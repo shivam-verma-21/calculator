@@ -1,20 +1,36 @@
-Built a Fully Functional Calculator Using HTML, CSS & JavaScript
-Happy to share my third project: a custom-designed Calculator App built completely from scratch using HTML, CSS, and JavaScript.
-This project helped me understand how real calculators work behind the scenes — managing inputs, operators, conditions, and UI updates in real-time.
-🔧 Key Features I Implemented
-✔ Standard operations (+, −, ×, ÷)
-✔ Special functions: %, 1/x, x², √x
-✔ CE, C, and Backspace (⌫) functionality
-✔ Negative number toggle (±)
-✔ Clean and minimal UI using CSS
-✔ Real-time input handling using event listeners
-✔ Safe evaluation logic with JavaScript
-🎯 What I Learned
-Handling sequential user inputs
-Implementing custom operator logic
-Updating UI dynamically
-Using conditions to control calculator states
-Creating a responsive button layout
-Small projects like this really sharpen problem-solving skills and improve JavaScript fundamentals.
-More projects coming soon! 🚀
-hashtag#HTML hashtag#CSS hashtag#JavaScript hashtag#FrontendDevelopment hashtag#WebApps hashtag#CodingPractice hashtag#LearningEveryday hashtag#BuildInPublic hashtag#DeveloperJourney hashtag#UIUX hashtag#Programming
+# Calculator App – HTML, CSS & JavaScript
+
+A fully functional and responsive Calculator App built from scratch using HTML, CSS, and JavaScript.  
+This project simulates a real calculator by handling user inputs, operators, expressions, and UI updates accurately and smoothly.
+
+---
+
+## Features
+
+- Standard arithmetic operations: +, −, ×, ÷  
+- Special functions: %, 1/x, x², √x  
+- CE (Clear Entry), C (Clear All), and Backspace functionality  
+- Negative number toggle (±)  
+- Real-time input validation and safe evaluation  
+- Clean, minimal, and responsive UI  
+- Smooth button interactions using event listeners
+
+---
+
+## What I Learned
+
+- Handling sequential user inputs and states  
+- Implementing custom operator logic  
+- Dynamic UI updates using DOM manipulation  
+- Creating safe evaluation logic without using eval  
+- Building a responsive button grid layout  
+- Managing multiple conditions and calculator flow
+
+---
+
+## Tech Stack
+
+- HTML  
+- CSS  
+- JavaScript  
+
